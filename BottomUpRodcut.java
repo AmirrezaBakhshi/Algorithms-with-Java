@@ -17,7 +17,6 @@ public class BottomUpRodcut{
                 }
             }
             r[i] = max;
-
         }
         return r[n];
     }
