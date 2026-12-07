@@ -1,5 +1,7 @@
 # Algorithms with Java
 
+[![CI](https://github.com/AmirrezaBakhshi/Algorithms-with-Java/actions/workflows/ci.yml/badge.svg)](https://github.com/AmirrezaBakhshi/Algorithms-with-Java/actions/workflows/ci.yml)
+
 A focused Java implementation of classic algorithms from *Introduction to Algorithms (CLRS)*, with paired top-down and bottom-up dynamic-programming solutions and automated tests.
 
 ## Implemented algorithms
