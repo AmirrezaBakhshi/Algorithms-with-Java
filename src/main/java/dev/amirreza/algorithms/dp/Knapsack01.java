@@ -8,7 +8,7 @@ public final class Knapsack01 {
         return solve(weights, values, n, capacity, new long[n + 1][capacity + 1], new boolean[n + 1][capacity + 1]);
     }
     private static long solve(int[] w, long[] v, int n, int cap, long[][] memo, boolean[][] seen) {
-        if (n == 0 || cap == 0) return 0;
+        if (n == 0) return 0;
         if (seen[n][cap]) return memo[n][cap];
         long best = solve(w, v, n - 1, cap, memo, seen);
         int item = n - 1;

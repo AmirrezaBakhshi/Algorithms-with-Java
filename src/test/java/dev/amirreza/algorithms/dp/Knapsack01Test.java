@@ -9,6 +9,11 @@ class Knapsack01Test {
     }
     @Test void zeroWeightItemIsSelectedAtMostOnce() {
         assertEquals(10, Knapsack01.bottomUp(new int[]{0, 2}, new long[]{5, 5}, 2));
+        assertEquals(10, Knapsack01.topDown(new int[]{0, 2}, new long[]{5, 5}, 2));
+    }
+    @Test void zeroCapacityCanStillSelectZeroWeightItems() {
+        assertEquals(5, Knapsack01.topDown(new int[]{0}, new long[]{5}, 0));
+        assertEquals(5, Knapsack01.bottomUp(new int[]{0}, new long[]{5}, 0));
     }
     @Test void rejectsMismatchedInputs() {
         assertThrows(IllegalArgumentException.class, () -> Knapsack01.topDown(new int[]{1}, new long[]{1, 2}, 1));
